@@ -1,0 +1,5 @@
+*.xlsx
+*.zip
+*.csv
+elt_staging_load.sql
+__pycache__/
