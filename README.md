@@ -5,7 +5,7 @@ A healthcare analytics case study in MySQL. I examined when ED-to-ward waits wer
 ## Run the SQL walkthrough
 
 1. Open a local connection in MySQL Workbench. Use MySQL Server 8.0 or newer.
-2. Open [run_portfolio_demo.sql](run_portfolio_demo.sql) and execute the **entire file**. It creates the separate `ward_wait_demo` database, loads 372 fictional hospital-day records, and displays the results. Your account needs permission to create databases and views.
+2. Open [run_portfolio_demo.sql](run_portfolio_demo.sql) and execute the **entire file**. It creates the separate `ward_wait_demo` database, loads 372 fictional hospital-day records, and displays the results.
 3. Check that the first result contains 372 records across three fictional hospitals. Read the remaining results in order: monthly extremes, weekday rankings, and annual trends.
 
 The public demo uses January data for each year and illustrates the query logic. The case-study findings below come from the full workbook and will differ from the demo outputs.
