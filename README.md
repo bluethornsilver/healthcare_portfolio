@@ -24,10 +24,6 @@ The source workbook contains 1,442 dates and 12,439 hospital-day records from 1 
 
 **Population context.** Sengkang's published count of residents aged 65 and above increased from 30,410 to 37,350 between June 2023 and June 2026. SKH's median wait rose from 5.63 to 6.59 over the matched annual wait windows. SingStat changed the planning boundary vintage in its 2026 files. The comparable 2023–2025 population increase was 16.44%. Campus planning areas describe hospital locations. Patient residence and age-specific ED visits would be needed to test the link at hospital level.
 
-## ELT appendix
-
-[Read the staging and transformation walkthrough](appendix/README.md).
-
 ## Sources
 
 - Hospital waiting-time workbook supplied for the project. The public demo uses synthetic wait records.
