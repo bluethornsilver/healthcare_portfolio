@@ -1,6 +1,19 @@
 # Emergency department to ward waiting times in Singapore
 
-A healthcare analytics case study in MySQL. I examined when ED-to-ward waits were shortest and longest, which hospitals showed sustained changes, and how those changes compared with resident population growth.
+A healthcare analytics case study in MySQL and Power BI. I examined when ED-to-ward waits were shortest and longest, which hospitals showed sustained changes, and how those changes compared with resident population growth.
+
+## Power BI dashboard
+
+[View the full dashboard (PDF, 2 pages)](median_wait_time.pdf)
+
+| Page | What it shows |
+|---|---|
+| 1. Waiting times | ED-to-ward waits by year and by weekday, with a selector for eight hospitals |
+| 2. Population context | Residents aged 65 and above in the hospital's planning area, next to its yearly waits, with a selector for three hospitals |
+
+The PDF is a static export with Sengkang General Hospital (SKH) selected. The hospital selectors work only in the Power BI file.
+
+**How to read page 2.** The two charts show how each measure changed over time. They do not show that population growth caused longer waits. SingStat also changed its planning boundaries in 2026, so the 2026 population count is not directly comparable with earlier years.
 
 ## Run the SQL walkthrough
 
